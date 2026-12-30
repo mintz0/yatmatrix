@@ -1,0 +1,19 @@
+[build-system]
+requires = ["flit_core >=3.11,<5"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "yatmatrix"
+dynamic = ["version"]
+description = 'The Matrix "digital rain" effect for the terminal. In 256 colors, with many details and fun effects!'
+readme = "README.md"
+requires-python = ">=3.7"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{name = "Joshua von den Hoff"}]
+
+[project.urls]
+Homepage = "https://github.com/mintz0/yatmatrix"
+
+[project.scripts]
+yatmatrix = "yatmatrix:main"
